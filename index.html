@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Expense Tracker</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="wrap">
+<header><div><p class="eyebrow">PERSONAL FINANCE</p><h1>Expense Tracker</h1><p class="muted">Know where your money goes.</p></div><button id="exportBtn" class="ghost">Export CSV ↓</button></header>
+<section class="summary"><article><span>Total Balance</span><strong id="balance">LKR 0.00</strong></article><article><span>Total Income</span><strong id="income">LKR 0.00</strong></article><article><span>Total Expenses</span><strong id="expense">LKR 0.00</strong></article></section>
+<section class="panel"><h2>Add a transaction</h2><form id="form"><input id="description" placeholder="Description" required><input id="amount" type="number" min="0.01" step="0.01" placeholder="Amount (LKR)" required><select id="type"><option value="expense">Expense</option><option value="income">Income</option></select><select id="category"><option>Food</option><option>Transport</option><option>Education</option><option>Shopping</option><option>Bills</option><option>Salary</option><option>Other</option></select><input id="date" type="date" required><button class="primary">Add transaction</button></form></section>
+<section class="panel"><div class="list-head"><h2>Recent transactions</h2><input id="search" placeholder="Search transactions…"></div><div id="transactions"></div></section>
+<footer>Demo project · Data is saved in this browser using local storage.</footer></main><script src="app.js"></script></body></html>
